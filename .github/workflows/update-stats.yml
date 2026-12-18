@@ -1,0 +1,74 @@
+name: Auto-Update Profile Stats
+
+on:
+  schedule:
+    # Runs every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/**"
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Create Assets Directory
+        run: mkdir -p assets
+
+      - name: Generate GitHub Stats
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          card: stats
+          options: "username=ArchiVerma444&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&icon_color=38BDF8&border_radius=6&count_private=true"
+          path: assets/github-stats.svg
+
+      - name: Fetch Streak Stats
+        continue-on-error: true
+        run: |
+          curl -fsSL "https://github-readme-streak-stats.herokuapp.com/?user=ArchiVerma444&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=A78BFA&currStreakNum=FFFFFF&currStreakLabel=38BDF8&sideNums=FFFFFF&sideLabels=E6EDF3&dates=8B949E&border_radius=6&v=${{ github.run_id }}" -o temp_streak.svg
+          if grep -q "<svg" temp_streak.svg; then mv temp_streak.svg assets/github-streak.svg; else rm -f temp_streak.svg; fi
+
+      - name: Generate Activity Graph
+        continue-on-error: true
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: ArchiVerma444
+          options: "bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true&border_radius=6"
+          output_path: assets/activity-graph.svg
+          token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Generate Top Languages
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          card: top-langs
+          options: "username=ArchiVerma444&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3&icon_color=38BDF8&border_radius=6"
+          path: assets/top-langs.svg
+
+      - name: Sanitize SVGs (Remove leading whitespace)
+        run: |
+          for file in assets/github-stats.svg assets/top-langs.svg assets/github-streak.svg assets/activity-graph.svg; do
+            if [ -f "$file" ]; then perl -0777 -pi -e 's/^\s+//' "$file"; fi
+          done
+
+      - name: Commit and Push Changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add assets/
+          git diff --quiet && git diff --staged --quiet || git commit -m "🤖 Auto-update local stats SVGs [skip ci]"
+          git push
