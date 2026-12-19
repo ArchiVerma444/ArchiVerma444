@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./photo.avif" alt="Archi Verma Banner" width="100%" style="border-radius: 6px;" />
+  <img src="./assets/banner.jpg" alt="Archi Verma Banner" width="100%" style="border-radius: 6px;" />
 </div>
 
 <div align="center">
