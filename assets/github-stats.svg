@@ -1,15 +1,14 @@
-<svg width="467" height="195" viewBox="0 0 467 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ArchiVerma444 GitHub Stats">
-  <rect width="467" height="195" rx="6" fill="#0D1117"/>
-  <rect x="0.75" y="0.75" width="465.5" height="193.5" rx="5.25" stroke="#30363D" stroke-width="1.5"/>
-  <text x="25" y="38" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="600">ArchiVerma444's GitHub Stats</text>
-  <text x="25" y="78" fill="#E6EDF3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="500">Total Stars Earned</text>
-  <text x="235" y="78" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700">Auto-updating...</text>
-  <text x="25" y="106" fill="#E6EDF3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="500">Total Commits (last year)</text>
-  <text x="235" y="106" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700">Auto-updating...</text>
-  <text x="25" y="134" fill="#E6EDF3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="500">Total PRs &amp; Issues</text>
-  <text x="235" y="134" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700">Auto-updating...</text>
-  <text x="25" y="168" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">Run "Auto-Update Profile Stats" workflow to populate live data</text>
-  <circle cx="407" cy="102" r="34" stroke="#21262D" stroke-width="6"/>
-  <circle cx="407" cy="102" r="34" stroke="#38BDF8" stroke-width="6" stroke-dasharray="150 214" stroke-linecap="round" transform="rotate(-90 407 102)"/>
-  <text x="407" y="109" text-anchor="middle" fill="#E6EDF3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700">Hi</text>
-</svg>
+<svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="#0D1117" xmlns="http://www.w3.org/2000/svg">
+    <style>
+    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38BDF8 }
+    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #E6EDF3 }
+    .gray { fill: #858585 }
+    </style>
+    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="#0D1117" stroke="#e4e2e2"/>
+    <text x="25" y="45" class="text">Something went wrong! file an issue at https://tiny.one/readme-stats</text>
+    <text data-testid="message" x="25" y="55" class="text small">
+      <tspan x="25" dy="18">Resource not accessible by integration</tspan>
+      <tspan x="25" dy="18" class="gray">OK</tspan>
+    </text>
+    </svg>
+  
