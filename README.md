@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/ArchiVerma444">
-    <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=34&duration=2200&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Hey%2C+I'm+Archi+Verma+%F0%9F%91%8B;1st-Year+Student+%40+RamdeoBaba+University;Aspiring+Full-Stack+Developer;Exploring+Different+Tech+Domains;C+%26+C%2B%2B+Problem+Solver;Building+with+HTML%2C+CSS%2C+JS%2C+Supabase+%26+Vercel" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=34&duration=2200&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Hey%2C+I'm+Archi+Verma+%F0%9F%91%8B;Aspiring+Full-Stack+Developer;Exploring+Different+Tech+Domains;C+%26+C%2B%2B+Problem+Solver;Building+with+HTML%2C+CSS%2C+JS%2C+Supabase+%26+Vercel" alt="Typing SVG" />
   </a>
 </div>
 
