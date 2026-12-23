@@ -18,7 +18,7 @@
 
 *I'm a 1st-year student at **RamdeoBaba University**, currently diving into **Full-Stack Development** while happily exploring different corners of Computer Science.*
 
-I don't have a trophy wall yet — and honestly, I'm totally fine with that! Year one is all about building strong fundamentals, staying curious, experimenting with new tools, and shipping small projects that teach me something new every week.
+
 
 ### 🌱 What I'm Exploring & Building
 
