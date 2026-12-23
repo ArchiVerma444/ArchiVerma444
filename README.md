@@ -8,7 +8,7 @@
   </a>
 </div>
 <div align="center">
-  <h4><i>"First year of college: 10% knowing what I'm doing, 90% debugging it, 100% enjoying the ride."</i></h4>
+  <h4><i>" 10% knowing what I'm doing, 90% debugging it, 100% enjoying the ride."</i></h4>
 </div>
 
 > **STATUS:** Learning the fundamentals, breaking things locally, fixing them eventually, and exploring where tech takes me.
